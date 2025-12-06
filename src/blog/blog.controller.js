@@ -76,6 +76,7 @@ export async function viewBlogs(req, res) {
 
 export async function searchBlogsByTitle(req, res, next) {
   try {
+    h;
     const { title } = req.query;
 
     if (!title) {
